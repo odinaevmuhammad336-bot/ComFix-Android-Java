@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Редактирование"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etOwnerEdit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Имя клиента"
+            android:textColor="@color/white"
+            android:textColorHint="@color/hint_gray"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etPhoneEdit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Телефон"
+            android:inputType="phone"
+            android:textColor="@color/white"
+            android:textColorHint="@color/hint_gray"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etModelEdit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Модель"
+            android:textColor="@color/white"
+            android:textColorHint="@color/hint_gray"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etDescEdit"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="@drawable/bg_input"
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:hint="Описание"
+            android:textColor="@color/white"
+            android:textColorHint="@color/hint_gray"
+            android:layout_marginBottom="24dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="Сохранить изменения"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMarkDone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input"
+            android:text="Отметить как ВЫПОЛНЕНО"
+            android:textColor="@color/primary_green"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDeleteRequest"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@color/surface"
+            android:text="Удалить заявку"
+            android:textColor="@color/error_red"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

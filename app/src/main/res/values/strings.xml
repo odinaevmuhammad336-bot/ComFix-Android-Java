@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CompFix</string>
+
+    <string name="home_title">Главная</string>
+    <string name="btn_create_repair">Ремонт железа</string>
+    <string name="btn_create_soft">Установка ПО</string> <string name="btn_stats">Статистика</string>
+
+    <string name="section_repair">Заявки на ремонт (Железо)</string>
+    <string name="section_soft">Заявки на ПО (Софт)</string>
+
+    <string name="hint_owner">Имя клиента</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="hint_device">Модель устройства (напр. Asus ROG)</string>
+    <string name="hint_problem">Описание проблемы</string>
+    <string name="hint_soft_type">Тип ПО (напр. Windows 10, Office)</string>
+
+    <string name="btn_submit">Отправить заявку</string>
+    <string name="btn_date">Выбрать дату</string>
+    <string name="btn_time">Выбрать время</string>
+</resources>
